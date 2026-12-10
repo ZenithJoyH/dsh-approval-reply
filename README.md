@@ -8,7 +8,7 @@ DSH web plugin: **a writing desk beside Allow/Reject**. While a tool approval is
 
 Approval cards offer only allow/reject. The common intent is "not like that — do it this way", which currently costs a rejection plus a separate message, and the model only sees `the user rejected tool "..."`.
 
-With this plugin, a floating panel appears beside the approval card while one is pending (an approval takes over the composer and hides its whole fallback subtree, so the panel is a Conversation frame layer, not a composer dock):
+With this plugin, a reply panel appears below the approval card while one is pending (an approval takes over the composer and hides its whole fallback subtree, so the panel is a Conversation frame layer, not a composer dock):
 
 - write the instruction (for example, "do not write that remote directory; work on the local copy first");
 - press **Reply and reject** or ⌘/Ctrl+Enter: the text goes to the Host, which injects it through `agent.steer()` as a `user` message, and only then rejects the call through the normal approval channel;
