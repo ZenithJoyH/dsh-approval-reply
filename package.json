@@ -1,0 +1,61 @@
+{
+  "name": "dsh-approval-reply",
+  "version": "0.1.1",
+  "description": "DSH web plugin: reply to a pending approval instead of only allow/reject — the text is sent as your instruction and the call is rejected. DSH Web 插件：审批时可直接写一段说明，作为你的指令发送并拒绝本次调用。",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "approval",
+    "permission",
+    "reply"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZenithJoyH/dsh-approval-reply.git"
+  },
+  "homepage": "https://github.com/ZenithJoyH/dsh-approval-reply#readme",
+  "bugs": {
+    "url": "https://github.com/ZenithJoyH/dsh-approval-reply/issues"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --check lib/index.js && node --check lib/client.js && node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
