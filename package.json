@@ -1,7 +1,7 @@
 {
   "name": "dsh-approval-reply",
   "version": "0.1.2",
-  "description": "DSH web plugin: reply to a pending approval instead of only allow/reject — the text is sent as your instruction and the call is rejected. DSH Web 插件：审批时可直接写一段说明，作为你的指令发送并拒绝本次调用。",
+  "description": "Send an optional message after a DSH approval card closes. 审批卡关闭后，可手动向原会话发送补充说明。",
   "keywords": [
     "dsh",
     "deepseek-harness",
